@@ -1,5 +1,16 @@
 <!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>五轴光路 · 版本选择</title>
-<style>body{font:16px/1.8 system-ui,"Microsoft YaHei",sans-serif;max-width:860px;margin:60px auto;padding:24px;color:#24323f;background:#f5f7fa}h1{font-size:28px}.card{display:block;padding:22px 26px;margin:18px 0;border:1px solid #d1d9e2;border-radius:12px;background:white;text-decoration:none;color:inherit}.active{border:2px solid #0d6a87}strong{font-size:21px}p{margin:8px 0}.badge{color:#0d6a87}.badge-v3{color:#5b48a5}small{color:#647283}</style>
+<style id="gv-ver-bar-style">
+.gv-ver-bar{position:sticky;top:0;z-index:9999;background:#f4f7fa;border-bottom:1px solid #d0dbe2;padding:8px clamp(12px,3vw,32px);font:13px/1.4 system-ui,"Microsoft YaHei",sans-serif}
+.gv-ver-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.gv-ver-label{font-weight:600;color:#4a5d6a;margin-right:4px;white-space:nowrap}
+.gv-ver-item{display:inline-flex;align-items:center;padding:4px 10px;border-radius:999px;border:1px solid #cbd6de;background:#fff;color:#233340;text-decoration:none;white-space:nowrap;transition:border-color .15s,color .15s,background .15s}
+.gv-ver-item:hover{border-color:#087e75;color:#087e75;background:#eef8f6}
+.gv-ver-active{background:#087e75;border-color:#087e75;color:#fff!important;font-weight:600;pointer-events:none}
+</style>
+<style>body{font:16px/1.8 system-ui,"Microsoft YaHei",sans-serif;margin:0;padding:0;color:#24323f;background:#f5f7fa}h1{font-size:28px}.card{display:block;padding:22px 26px;margin:18px 0;border:1px solid #d1d9e2;border-radius:12px;background:white;text-decoration:none;color:inherit}.active{border:2px solid #0d6a87}strong{font-size:21px}p{margin:8px 0}.badge{color:#0d6a87}.badge-v3{color:#5b48a5}small{color:#647283}</style>
+<body>
+<nav id="gv-ver-switcher" class="gv-ver-bar" aria-label="版本切换"><div class="gv-ver-inner"><span class="gv-ver-label">五轴光路版本</span><a class="gv-ver-item gv-ver-active" href="./" aria-current="page">版本总览</a><a class="gv-ver-item" href="galvo-validator.html">V1 · 8镜片</a><a class="gv-ver-item" href="v2/">V2 · 6镜片深孔</a><a class="gv-ver-item" href="v3/">V3 · 3镜片装配</a><a class="gv-ver-item" href="v4/">V4 · 目录镜片</a><a class="gv-ver-item" href="v5.1/">V5.1</a><a class="gv-ver-item" href="v5.2/">V5.2</a><a class="gv-ver-item" href="v5/">V5.3 · 现行定型</a></div></nav>
+<div style="max-width:860px;margin:32px auto;padding:0 24px 48px">
 <h1>五轴光路 · 独立版本</h1><p>各版光学处方、三维光路交互与参数表分别保存；所有 Zemax 工程文件仅保存在本地主机，网页端已下架下载入口。</p>
 <a class="card active" href="v5/"><strong>V5.3 · 一体全包覆五轴深孔扫描头</strong><p class="badge">515 nm · 129 部件全包覆机箱 · 圆柱抱箍 + L1 曲柄滑块 · 2026-11-27</p><p>主箱体 328×294×188 mm（总外包络 362×326×221.9 mm），默认展示整机机箱与三维尺寸标注，并支持一键 1:1 叠图对比 SCANLAB precSYS 尺寸。</p><small>四轴底板 6×M4 圆柱抱箍夹紧（零外露尾座）；L1 采用 Extra-Galvo-14-X + 曲柄连杆 + HIWIN MGN9 导轨（五轴全数字振镜）；13 工况深孔底功率 94.37%–100.00%（常规 ≥97.49%）；M²=1.2 最大 D4σ 13.809 µm；路线 A Q18 逆解 285 项 / 286 拍（1.43 µs）。</small></a>
 <a class="card" href="v5.2/"><strong>V5.2 · 五轴深孔扫描头（音圈归档版）</strong><p class="badge">515 nm · 106 部件总装 · 2026-11-27</p><p>查看 V5.2 深孔优选光学处方与早期音圈机箱占位，回看 24 个主配置和 13 个孔道工况。</p><small>按 1 W 入射归一化，3° 极限工况孔底最低功率为 94.37%，其余 12 个工况最低为 97.49%。M²=1.2 时最大 D4σ 长轴为 13.809 µm。</small></a>
@@ -8,4 +19,4 @@
 <a class="card" href="v4/"><strong>V4 · 目录透镜与扫描镜光路</strong><p class="badge">目录单透镜 + G2/G3 等光程固定出光 · 2026-11-18</p><p>L1 = EKSMA 114-1118E、L2 = OptoSigma SLSQ-25-120P 反置、F75 = EKSMA 117-5075，匹配四片 Wavelength SCM 扫描镜。工作像面 Z0 = −76.0 mm（喷嘴底面 Z = −66.0 mm，保持 10.0 mm 净空）。</p><small>21 配置 256² Strehl 0.9814–1.0000；1024² POP D4σ 16.42–24.52 µm（最大长短轴比 1.0633）；Ø100 µm 深孔 13 工况孔底功率 99.34%–100.00%；PMAC Prog 30 五轴在线逆解 1 ms 实采 3D RMS 0.133 µm；FPGA Q18 241 项 / 242 周期 0 LSB。</small></a>
 <a class="card" href="v3/"><strong>V3 · G1净空改进三镜片</strong><p class="badge-v3">独立测试通过 · 2026-10-30</p><p>G1/G2错位，不增加镜片；G1旁采样最小净空13.679 mm；G4兼向下折转。</p><small>532目标几何/机械及21配置原生光线与POP通过。真实CAD、连续运动和新布局孔道POP仍需另行验收。</small></a>
 <a class="card" href="v2/"><strong>V2 · 六镜片对照</strong><p>L1/L2＋四片F75物镜，独立固定折转镜。原V2处方和说明保留。</p></a>
-<a class="card" href="galvo-validator.html"><strong>V1 · 冻结参考</strong><p>原整机光路与同心圆扫描演示。</p></a></html>
+<a class="card" href="galvo-validator.html"><strong>V1 · 冻结参考</strong><p>原整机光路与同心圆扫描演示。</p></a></div></body></html>

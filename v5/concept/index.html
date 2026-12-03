@@ -114,8 +114,18 @@
       .sidebar { height: auto; border-left: none; border-top: 1px solid var(--line); }
     }
   </style>
+<style id="gv-ver-bar-style">
+.gv-ver-bar{position:sticky;top:0;z-index:9999;background:#0c171b;border-bottom:1px solid #2b3f45;padding:9px clamp(14px,3vw,48px);font:13px/1.4 Inter,"Microsoft YaHei",system-ui,sans-serif}
+.gv-ver-inner{max-width:1640px;margin:0 auto;display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.gv-ver-label{font-weight:600;color:#93b0ad;margin-right:4px;white-space:nowrap}
+.gv-ver-item{display:inline-flex;align-items:center;padding:4px 11px;border-radius:999px;border:1px solid #32474e;background:#162329;color:#d8ebe7;text-decoration:none;white-space:nowrap;transition:border-color .15s,color .15s,background .15s}
+.gv-ver-item:hover{border-color:#86dfb0;color:#86dfb0;background:#1b3036}
+.gv-ver-active{background:#86dfb0;border-color:#86dfb0;color:#0d1c20!important;font-weight:700;pointer-events:none}
+</style>
 </head>
 <body>
+<nav id="gv-ver-switcher" class="gv-ver-bar" aria-label="版本切换"><div class="gv-ver-inner"><span class="gv-ver-label">五轴光路版本</span><a class="gv-ver-item" href="../../">版本总览</a><a class="gv-ver-item" href="../../galvo-validator.html">V1 · 8镜片</a><a class="gv-ver-item" href="../../v2/">V2 · 6镜片深孔</a><a class="gv-ver-item" href="../../v3/">V3 · 3镜片装配</a><a class="gv-ver-item" href="../../v4/">V4 · 目录镜片</a><a class="gv-ver-item" href="../../v5.1/">V5.1</a><a class="gv-ver-item" href="../../v5.2/">V5.2</a><a class="gv-ver-item gv-ver-active" href="../../v5/" aria-current="page">V5.3 · 现行定型</a></div></nav>
+
   <div class="app">
     <div class="stage">
       <div id="viewport"></div>
